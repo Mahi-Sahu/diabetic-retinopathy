@@ -1,0 +1,88 @@
+.login-container{
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  background-color: #EAEAEA;
+}
+
+.auth-container{
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    background-color: #325A63;
+    box-shadow: 0 2px 5px #325A63;
+    border-radius: 10px;
+}
+
+.auth-container h2{
+    font-size: 2rem;
+    font-weight: bold;
+    color: #EAEAEA;
+}
+.auth-container form{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 1rem;
+}
+.auth-container label{
+    margin: 3px;
+    font-size: 16px;
+    color: #EAEAEA;
+}
+.auth-container input{
+    border: none;
+    border-radius: 5px;
+    padding: 3px 5px;
+    margin-bottom: 5px;
+    transition: 0.3s ease;
+}
+.auth-container input:hover{
+    scale: 1.02;
+}
+
+.login-footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1rem;
+}
+
+.login-footer button{
+    padding: 3px 7px;
+    border: none;
+    background-color: #EAEAEA;
+    width: fit-content;
+    color: black;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s ease-in-out;
+    margin: 0px 8px;
+}
+
+.login-footer button:hover{
+    background-color: #EDA531;
+    border: none;
+    scale: 1.03;
+}
+
+.login-footer p{
+    margin: 0;
+    color: #EAEAEA;
+}
+
+.signup-link{
+    margin-top: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #EAEAEA;
+}
+.signup-link:hover{
+    color: #EDA531;
+    text-decoration: underline;
+}
